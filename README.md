@@ -47,6 +47,6 @@
 
 ### 链接
 
-- 个人网站：https://pwq.cat
+- 个人网站：https://home.pwq.cat
 - 服务状态：https://status.pwq.cat
 - Catnet：https://id.pwq.cat
