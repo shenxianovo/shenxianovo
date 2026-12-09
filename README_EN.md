@@ -48,5 +48,4 @@ Interned at: ByteDance · Bilibili · NetEase Cloud Music
 ### Links
 
 - Website: https://home.pwq.cat
-- Service Status: https://status.pwq.cat
-- Catnet: https://id.pwq.cat
+- Catnet: https://pwq.cat

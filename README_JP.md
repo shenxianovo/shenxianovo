@@ -48,5 +48,4 @@
 ### リンク
 
 - ウェブサイト: https://home.pwq.cat
-- サービスステータス: https://status.pwq.cat
-- Catnet：https://id.pwq.cat
+- Catnet：https://pwq.cat
